@@ -237,6 +237,26 @@ tbody th { padding: var(--row-gap) 5px var(--row-gap) 8px; }
   color: var(--muted);
 }
 .control-strip strong { color: var(--ink); }
+.site-footer {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: .88rem;
+  color: var(--muted);
+}
+.site-footer h3 { font-size: .92rem; color: var(--ink); margin-bottom: 8px; }
+.site-footer ul { margin: 0; padding-left: 1.15em; display: grid; gap: 6px; line-height: 1.4; }
+.site-footer a, .reader-paper a { color: var(--reed); text-underline-offset: .2em; }
+.reader-paper {
+  padding: 13px var(--gutter) 16px;
+  border-top: 1px solid var(--line);
+  background: #f6f9f7;
+  font-size: .87rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.reader-paper strong { color: var(--ink); }
+.doi-link { white-space: nowrap; }
 
 /* The source sheet preserves the comparison and its scroll position behind it. */
 html:has(dialog[open]) { overflow: hidden; }

@@ -137,6 +137,25 @@ function sourceSection(study, source) {
   return section;
 }
 
+function paperLink(paper) {
+  const link = element("a", "", paper.title);
+  link.href = paper.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+
+function paperCitation(paper) {
+  const row = element("span");
+  row.append(paper.authors + " (" + paper.year + "). ", paperLink(paper), ". " + paper.journal + ". ");
+  const doi = element("a", "doi-link", "doi:" + paper.doi);
+  doi.href = paper.url;
+  doi.target = "_blank";
+  doi.rel = "noopener noreferrer";
+  row.append(doi);
+  return row;
+}
+
 const reader = byId("reader");
 let lastTrigger = null;
 
@@ -147,6 +166,7 @@ function openReader(study, row, cell, trigger) {
   byId("interpretation-heading").textContent = row.key === "hypothesis" || row.key === "evidence" ? "Interpretation" : "Summary";
   byId("interpretation").textContent = cell.interpretation;
   byId("sources").replaceChildren(...cell.sources.map(source => sourceSection(study, source)));
+  byId("reader-paper").replaceChildren(element("strong", "", "Original paper: "), paperCitation(study.paper));
   reader.classList.toggle("two-columns", cell.sources.length > 1);
   reader.classList.toggle("has-figure", cell.sources.some(source => source.graphic));
   reader.showModal();
@@ -172,6 +192,11 @@ reader.addEventListener("click", event => {
 });
 
 renderComparison(studyOrder);
+byId("paper-refs").replaceChildren(...studyOrder.map(id => {
+  const item = element("li");
+  item.append(paperCitation(studies[id].paper));
+  return item;
+}));
 for (const study of Object.values(studies)) {
   for (const ref of Object.values(study.refs)) {
     if (ref.src) {

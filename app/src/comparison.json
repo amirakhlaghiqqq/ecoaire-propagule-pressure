@@ -5,6 +5,14 @@
       "folder": "drake_2005",
       "name": "Water fleas",
       "citation": "Drake et al. (2005)",
+      "paper": {
+        "authors": "Drake, J. M., Baggenstos, P. & Lodge, D. M.",
+        "year": 2005,
+        "title": "Propagule pressure and persistence in experimental populations",
+        "journal": "Biology Letters 1, 480–483",
+        "doi": "10.1098/rsbl.2005.0375",
+        "url": "https://doi.org/10.1098/rsbl.2005.0375"
+      },
       "art": "flea",
       "cells": {
         "hypothesis": {
@@ -92,6 +100,14 @@
       "folder": "duggan_2006",
       "name": "Aquarium fish",
       "citation": "Duggan et al. (2006)",
+      "paper": {
+        "authors": "Duggan, I. C., Rixon, C. A. M. & MacIsaac, H. J.",
+        "year": 2006,
+        "title": "Popularity and propagule pressure: determinants of introduction and establishment of aquarium fish",
+        "journal": "Biological Invasions 8, 377–382",
+        "doi": "10.1007/s10530-004-2310-2",
+        "url": "https://doi.org/10.1007/s10530-004-2310-2"
+      },
       "art": "fish",
       "cells": {
         "hypothesis": {
@@ -186,6 +202,14 @@
       "folder": "chadwell_2008",
       "name": "Hydrilla",
       "citation": "Chadwell & Engelhardt (2008)",
+      "paper": {
+        "authors": "Chadwell, T. B. & Engelhardt, K. A. M.",
+        "year": 2008,
+        "title": "Effects of pre-existing submersed vegetation and propagule pressure on the invasion success of Hydrilla verticillata",
+        "journal": "Journal of Applied Ecology 45, 515–523",
+        "doi": "10.1111/j.1365-2664.2007.01384.x",
+        "url": "https://doi.org/10.1111/j.1365-2664.2007.01384.x"
+      },
       "art": "plant",
       "cells": {
         "hypothesis": {
