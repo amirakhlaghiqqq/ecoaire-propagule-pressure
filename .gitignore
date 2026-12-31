@@ -6,6 +6,7 @@
 .DS_Store
 __pycache__/
 *.py[cod]
+~$*
 /e
 
 # Source PDFs (copyrighted — keep local only)
