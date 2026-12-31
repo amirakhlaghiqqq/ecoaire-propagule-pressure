@@ -1,0 +1,20 @@
+# Secrets and local environment
+.env
+.env.*
+
+# OS and stray files
+.DS_Store
+__pycache__/
+*.py[cod]
+/e
+
+# Source PDFs (copyrighted — keep local only)
+Papers/
+TIB_EcoAIRE_44-2026_Screening_Task.pdf
+
+# Private notes and superseded drafts
+PhD_position.md
+EcoAIRE-contrast-plan.md
+My_notes.md
+EcoAIRE-contrast.json
+output/

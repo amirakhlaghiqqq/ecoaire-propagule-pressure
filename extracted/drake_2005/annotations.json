@@ -1,0 +1,272 @@
+[
+  {
+    "id": "T01",
+    "tags": [
+      "H"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      1
+    ],
+    "location": "p. 480, Abstract, left column, sentences 1–2",
+    "original_text": "Average inoculum size and number of introductions are known to have positive effects on population persistence. However, whether these factors affect persistence independently or interact is unknown."
+  },
+  {
+    "id": "T02",
+    "tags": [
+      "E"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      1
+    ],
+    "location": "p. 480, Abstract, left column, sentence 5",
+    "original_text": "We conclude that for this system the most important aspect of propagule pressure is immigration rate, with relatively minor additional effects of introduction frequency and negligible effects of inoculum size."
+  },
+  {
+    "id": "T03",
+    "tags": [
+      "H"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      1
+    ],
+    "location": "p. 480, Introduction, left column, paragraph 1 (sentence 4)",
+    "original_text": "Propagule pressure, the rate a species is introduced into an ecosystem, is a key element explaining why some populations persist while others do not (Forsyth & Duncan 2001; Kolar & Lodge 2001; Cassey et al. 2004; Lockwood et al. 2005)."
+  },
+  {
+    "id": "T04",
+    "tags": [
+      "H"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      1
+    ],
+    "location": "p. 480, Introduction, left–right columns, paragraph 2 (sentences 1–4)",
+    "original_text": "Evidence for effects of propagule pressure on population persistence has been compiled from observational and experimental studies. Recent reviews confirm that successful establishment of insects, zooplankton, fishes, birds and mammals is correlated with the number of organisms introduced (inoculum size) and with the number of introduction events (Veltman et al. 1995; Kolar & Lodge 2001; Duncan et al. 2003; Cassey et al. 2004; Lockwood et al. 2005). However, so far only effects of inoculum size have been shown experimentally (Crowell 1973; Ebenhard 1989; Ahlroth et al. 2003). Determining the effect of interactions between inoculum size and number of introductions is an important question for research (Lockwood et al. 2005)."
+  },
+  {
+    "id": "T05",
+    "tags": [
+      "H",
+      "O",
+      "C"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      1
+    ],
+    "location": "p. 480, Introduction, right column, paragraph 2 (sentences 5–6)",
+    "original_text": "Here, we report results of an experiment in which we used different levels of inoculum size and introduction frequency (number of introductions per unit time) to test for effects on persistence of water fleas (Daphnia magna). To our knowledge, this is the first demonstration of the effects of inoculum size and introduction frequency on persistence."
+  },
+  {
+    "id": "T06",
+    "tags": [
+      "C"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      1
+    ],
+    "location": "p. 480, Methods, subsection 2a, right column, paragraph 1 (sentence 1)",
+    "original_text": "Daphnia are a common model for experimental population dynamics and have been used previously to study persistence (Drake & Lodge 2004; Drake 2005)."
+  },
+  {
+    "id": "T07",
+    "tags": [
+      "O",
+      "C"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      1
+    ],
+    "location": "p. 480, Methods, subsection 2a, right column, paragraph 1 (sentences 2–6)",
+    "original_text": "Our experiment comprised seven replicate populations for two experimental factors (inoculum size and introduction frequency) at four levels each in a blocked arrangement for a total of 7×4²=112 populations. Experimental microcosms were plastic containers filled with approximately 750 mL of groundwater and inoculated with different numbers of parthenogenetic (female) D. magna, depending on treatment. Factors were the number of individuals (2, 4, 6, or 8) added to the population during each introduction event, and the frequency at which introductions occurred (every 2, 4, 6, or 8 days). By using the frequency of introduction as our factor rather than the number of introductions, we can interpret the interaction biologically as the overall rate of immigration (immigration rate=size×frequency). Thus, our design comprised 11 levels of immigration for many of which there are different combinations of inoculum size and frequency (table 1)."
+  },
+  {
+    "id": "T08",
+    "tags": [
+      "O",
+      "C"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      1
+    ],
+    "location": "p. 480, Methods, subsection 2a, right column, paragraph 1 (sentences 7–11)",
+    "original_text": "Populations were initialized by their first introduction event and were counted daily. Introduced individuals of unknown age and size were haphazardly selected from stock populations and added to persisting populations after counting. No individuals were added to extinct populations. Non-extinct populations were maintained in a greenhouse for 41 days with natural photoperiod (ranging from 9.2 to 10.4 h of light) and ambient temperature ca 21 °C. Food was provided ad libitum as Selenastrum sp. cultured in a dilute solution of Alga-gro medium (Carolina Biological Supply Company)."
+  },
+  {
+    "id": "T09",
+    "tags": [
+      "H",
+      "O"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      1
+    ],
+    "location": "p. 480, Methods, subsection 2b(i), right column, paragraph 1",
+    "original_text": "Realized population growth rate refers to the difference between final and initial population sizes. We expected the largest effect to be a positive relationship between immigration rate and final population size. However, inoculum size and introduction frequency might also affect final population size through their effect on demographic variance. We reasoned that after controlling for immigration rate, inoculum size would be negatively associated with population growth rate and introduction frequency would be positively associated with population growth rate as combinations of low frequency and large inoculum size would result in larger variance compared to combinations of high frequency and small population size for a given introduction rate. For example, two different ways of obtaining the immigration rate of one individual per day are to introduce one individual every day or two individuals every two days. The second case (larger inoculum size introduced less frequently) would result in a higher demographic variance, which might reduce realized population growth rate. Thus, we hypothesized that population growth rate would be positively related to immigration rate and introduction frequency and negatively related to inoculum size. We tested these hypotheses with multiple linear regression."
+  },
+  {
+    "id": "Table 1",
+    "tags": [
+      "O"
+    ],
+    "type": "table",
+    "pdf_pages": [
+      2
+    ],
+    "location": "p. 481, top, Table 1 (referenced in Methods, subsection 2a)",
+    "caption": "Table 1. Immigration rate (number per day) is the product of introduction frequency and the number of Daphnia introduced per event in a laboratory experiment.",
+    "image_path": "tables/table_1.png"
+  },
+  {
+    "id": "T10",
+    "tags": [
+      "H",
+      "O"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      2
+    ],
+    "location": "p. 481, Methods, subsection 2b(ii), left column, paragraph 1",
+    "original_text": "We scored persistence according to whether or not each population was extant at the end of the experiment. Reasoning that immigration rate (the product of inoculum size and introduction frequency) is the most parsimonious explanation of persistence, we first tested for its effect with Kendall’s τ for non-parametric correlation, providing a conservative test of our hypothesis. Obtaining a significant result, we performed logistic regression to estimate any additional effects of inoculum size or introduction frequency."
+  },
+  {
+    "id": "T11",
+    "tags": [
+      "H",
+      "O"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      2
+    ],
+    "location": "p. 481, Methods, subsection 2b(iii), left column, paragraph 2",
+    "original_text": "Time-to-extinction is predicted to decrease with demographic variance. Reasoning as above, we predicted that for a given immigration rate combinations of low frequency and large inoculum size would result in larger demographic variance reducing time-to-extinction. We tested for effects of experimental factors on time-to-extinction with Cox proportional hazards regression for right-censored observations (Cox & Oakes 1984)."
+  },
+  {
+    "id": "T12",
+    "tags": [
+      "E"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      2
+    ],
+    "location": "p. 481, Results, subsection 3a, left column, paragraph 1",
+    "original_text": "Population size on the final day of the experiment (day 41) increased with introduction frequency and inoculum size (figure 1). Not surprisingly, immigration rate had a significant effect on final population size (p<0.0001; R²fullmodel=0.46). Introduction frequency also had a significant positive effect on final population size (p=0.007), while there was no detectable effect of inoculum size (p=0.928)."
+  },
+  {
+    "id": "Figure 1",
+    "panel": null,
+    "tags": [
+      "E"
+    ],
+    "type": "figure",
+    "pdf_pages": [
+      2
+    ],
+    "location": "p. 481, right column, Figure 1 (referenced in Results, subsection 3a)",
+    "caption": "Figure 1. Average population size in experimental populations after 41 days increases with immigration frequency and inoculum size.",
+    "image_path": "figures/figure_1.png"
+  },
+  {
+    "id": "T13",
+    "tags": [
+      "E"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      2
+    ],
+    "location": "p. 481, Results, subsection 3b, left column, paragraph 1",
+    "original_text": "Of 112 total populations, 12 (10.7%) went extinct during the 41 day duration of the experiment. For all populations that went extinct, the mean time to extinction was 13.2 days (s.d.=13.3 days; figure 2). Consistent with our prediction, immigration rate was positively correlated with persistence (Kendall’s τ=0.28, p<0.0001). As expected, immigration rate had a significant positive effect on persistence in logistic regression (p=0.009). Neither inoculum size nor introduction frequency was significant when included as covariates, either separately or in a single model (α=0.05)."
+  },
+  {
+    "id": "Figure 2",
+    "panel": null,
+    "tags": [
+      "E"
+    ],
+    "type": "figure",
+    "pdf_pages": [
+      2
+    ],
+    "location": "p. 481, right column, Figure 2 (referenced in Results, subsection 3b)",
+    "caption": "Figure 2. The distribution of observed extinction times (N=12) in experimental populations.",
+    "image_path": "figures/figure_2.png"
+  },
+  {
+    "id": "T14",
+    "tags": [
+      "E",
+      "O"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      2
+    ],
+    "location": "p. 481, Results, subsection 3c, left–right columns, paragraph 1",
+    "original_text": "Minimum and maximum times-to-extinction were 5 days and 41 days, respectively. We fit Cox regressions to all five possible combinations of the two experimental factors (table 2). Coefficients were never significant for anything other than immigration rate in models with both immigration and one or both of inoculum size and introduction frequency, providing no evidence that inoculum size or introduction frequency contributed to time-to-extinction beyond their contribution to introduction rate (table 2: models 1, 2 and 3). The remaining two models represent additive (model 4: inoculum size+introduction frequency) and multiplicative (model 5: immigration rate=inoculum size×introduction frequency) effects of experimental factors, respectively. The negative log-likelihood scores for these models differ only by 1.3, suggesting that there is no difference between the additive and multiplicative models. Indeed, the maximum difference among all models was only 1.4."
+  },
+  {
+    "id": "Table 2",
+    "tags": [
+      "E",
+      "O"
+    ],
+    "type": "table",
+    "pdf_pages": [
+      3
+    ],
+    "location": "p. 482, top, Table 2 (referenced in Results, subsection 3c)",
+    "caption": "Table 2. Models of inoculum size and introduction frequency were fit to extinction time data from experimental populations. (Statistical significance of tests for experimental effects on time-to-extinction were computed with Cox proportional hazards regression. Negative log-likelihood scores indicate that the data marginally support model 1 compared with models 2–5.)",
+    "image_path": "tables/table_2.png"
+  },
+  {
+    "id": "T15",
+    "tags": [
+      "H",
+      "C"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      3
+    ],
+    "location": "p. 482, Discussion, left column, paragraph 1",
+    "original_text": "Theories in conservation biology (Diamond 1975), metapopulation ecology (Hanksi 1999), population ecology (Haccou & Iwasa 1996; Matis & Kiffe 2000; Haccou & Vatunin 2003) and invasion biology (Leung et al. 2004; MacIsaac et al. 2004) have emphasized the importance of immigration for population persistence. Though the contribution of immigration to population growth rate is typically small, immigration is of considerable importance in stochastic models (Bailey 1964; Renshaw 1991; Matis & Kiffe 2000), and in nature, where rescue effects dramatically enhance growth of nearly extinct populations (Brown & Kodric-Brown 1977; Gotelli 1991)."
+  },
+  {
+    "id": "T16",
+    "tags": [
+      "E",
+      "C"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      3
+    ],
+    "location": "p. 482, Discussion, left column, paragraph 2",
+    "original_text": "We have shown that for a model system immigration rate was positively associated with persistence, final population size, and time-to-extinction, consistent with theory (Haccou & Iwasa 1996; Haccou & Vatunin 2003). Further, in our experiment about half of the variation in final population size was explained by experimental factors associated with immigration (R²=0.46), leaving demographic stochasticity and residual uncontrolled variation to account for the remainder. The fact that immigration accounted for such a large fraction of the overall variation in observed population sizes underscores its importance for population persistence and growth in small populations; in this case, immigration was at least as important as demographic stochasticity, which is far more commonly studied."
+  },
+  {
+    "id": "T17",
+    "tags": [
+      "H",
+      "C"
+    ],
+    "type": "text",
+    "pdf_pages": [
+      3
+    ],
+    "location": "p. 482, Discussion, left column, paragraph 3",
+    "original_text": "How the components of propagule pressure—inoculum size and introduction frequency—affect persistence in assemblages of multiple species is currently unknown, though there is a body of research on the effect of introduction rate on species richness (e.g. Robinson & Dickerson 1987; Robinson & Edgemon 1988). We speculate that introduction frequency will be crucial to persistence of populations with low average individual fitness resulting from inter-specific interactions, particularly in competitively structured communities that, if unperturbed, eventually result in exclusion. As initial colonization and persistence of introduced propagules in such communities is affected by environmental fluctuations (Davis et al. 2000), the interaction of environmental variation and immigration rates on different time scales is an important topic for research."
+  }
+]

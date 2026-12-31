@@ -1,0 +1,305 @@
+{
+  "studyOrder": ["drake", "duggan", "chadwell"],
+  "studies": {
+    "drake": {
+      "folder": "drake_2005",
+      "name": "Water fleas",
+      "citation": "Drake et al. (2005)",
+      "art": "flea",
+      "cells": {
+        "hypothesis": {
+          "body": "A higher immigration rate raises persistence (and tests if size or frequency adds extra effect).",
+          "interpretation": "The paper asks whether immigration rate explains persistence and whether release size or frequency adds anything beyond that rate.",
+          "sources": [
+            {
+              "heading": "What the authors tested",
+              "quotes": [
+                ["T05", "Here, we report results of an experiment in which we used different levels of inoculum size and introduction frequency (number of introductions per unit time) to test for effects on persistence of water fleas (Daphnia magna)."],
+                ["T10", "Reasoning that immigration rate (the product of inoculum size and introduction frequency) is the most parsimonious explanation of persistence, we first tested for its effect with Kendall’s τ for non-parametric correlation, providing a conservative test of our hypothesis.", "the most parsimonious explanation of persistence"]
+              ]
+            }
+          ]
+        },
+        "pressure": {
+          "lead": "Controlled immigration rate",
+          "scale": "Manipulated · 0.25–4 per day",
+          "body": "2–8 individuals every 2–8 days, averaging 0.25–4 per day.",
+          "interpretation": "Two animals every two days and eight every eight days both average one arrival per day. This design lets the researchers compare different schedules at the same rate.",
+          "sources": [
+            {
+              "heading": "Release schedules",
+              "quotes": [
+                ["T07", "Factors were the number of individuals (2, 4, 6, or 8) added to the population during each introduction event, and the frequency at which introductions occurred (every 2, 4, 6, or 8 days).", "every 2, 4, 6, or 8 days"]
+              ],
+              "graphic": "Table 1"
+            }
+          ]
+        },
+        "success": {
+          "lead": "Population persistence",
+          "scale": "Binary yes/no · day 41",
+          "body": "Was the population still present on day 41?",
+          "interpretation": "Scored as presence/absence at the end of the experiment while surviving populations still receive introductions. It does not test self-sustainability after releases stop.",
+          "sources": [
+            {
+              "heading": "Definition of persistence",
+              "quotes": [
+                ["T10", "We scored persistence according to whether or not each population was extant at the end of the experiment.", "extant at the end of the experiment"],
+                ["T08", "Populations were initialized by their first introduction event and were counted daily. Introduced individuals of unknown age and size were haphazardly selected from stock populations and added to persisting populations after counting. No individuals were added to extinct populations.", "counted daily", "added to persisting populations", "No individuals were added to extinct populations"]
+              ]
+            }
+          ]
+        },
+        "context": {
+          "body": "112 populations of Daphnia magna in greenhouse containers (41 days, ad libitum food).",
+          "interpretation": "Seven replicates for each of 16 schedules under controlled greenhouse conditions with ad libitum food.",
+          "sources": [
+            {
+              "heading": "Experimental populations",
+              "quotes": [
+                ["T07", "Our experiment comprised seven replicate populations for two experimental factors (inoculum size and introduction frequency) at four levels each in a blocked arrangement for a total of 7×4²=112 populations. Experimental microcosms were plastic containers filled with approximately 750 mL of groundwater and inoculated with different numbers of parthenogenetic (female) D. magna, depending on treatment.", "7×4²=112 populations"],
+                ["T08", "Non-extinct populations were maintained in a greenhouse for 41 days with natural photoperiod (ranging from 9.2 to 10.4 h of light) and ambient temperature ca 21 °C."],
+                ["T08", "Food was provided ad libitum as Selenastrum sp. cultured in a dilute solution of Alga-gro medium (Carolina Biological Supply Company).", "Food was provided ad libitum"]
+              ]
+            }
+          ]
+        },
+        "evidence": {
+          "lead": "Direct · controlled rate",
+          "body": "More populations persisted at higher rates (12/112 extinct); size and frequency added no detectable extra effect.",
+          "reference": "Results §3(b), p. 481",
+          "interpretation": "Support is direct because the researchers controlled immigration and observed persistence during releases. Once the model included immigration rate, neither release size nor frequency explained a detectable additional difference in persistence. Note: Figure 1 shows a separate outcome (final population size, §3a), not persistence (§3b).",
+          "sources": [
+            {
+              "heading": "Persistence through day 41",
+              "quotes": [
+                ["T13", "Of 112 total populations, 12 (10.7%) went extinct during the 41 day duration of the experiment."],
+                ["T13", "Consistent with our prediction, immigration rate was positively correlated with persistence (Kendall’s τ=0.28, p<0.0001). As expected, immigration rate had a significant positive effect on persistence in logistic regression (p=0.009). Neither inoculum size nor introduction frequency was significant when included as covariates, either separately or in a single model (α=0.05).", "immigration rate had a significant positive effect on persistence in logistic regression (p=0.009)."]
+              ]
+            },
+            {
+              "heading": "Separate outcome: final size (day 41)",
+              "quotes": [
+                ["T12", "Not surprisingly, immigration rate had a significant effect on final population size (p<0.0001; R²fullmodel=0.46). Introduction frequency also had a significant positive effect on final population size (p=0.007), while there was no detectable effect of inoculum size (p=0.928).", "Introduction frequency also had a significant positive effect on final population size (p=0.007)"]
+              ],
+              "graphic": "Figure 1"
+            }
+          ]
+        }
+      }
+    },
+    "duggan": {
+      "folder": "duggan_2006",
+      "name": "Aquarium fish",
+      "citation": "Duggan et al. (2006)",
+      "art": "fish",
+      "cells": {
+        "hypothesis": {
+          "body": "Higher propagule pressure favors introduction and establishment of aquarium fish.",
+          "interpretation": "The authors connect commercial availability as a proxy to two stages. Fish must first reach freshwater habitats, then form established populations.",
+          "sources": [
+            {
+              "heading": "The general expectation",
+              "quotes": [
+                ["T02", "Larger and/or more frequent introductions are thus expected to have greater probabilities of successful establishment."]
+              ]
+            },
+            {
+              "heading": "The aquarium pathway",
+              "quotes": [
+                ["T05", "Using data of fish occurrence in aquarium stores and from United States and Canadian waters that presumably originated from private aquaria, we test the hypothesis that propagule pressure is a major determinant of introduction and establishment via the aquarium hobby.", "propagule pressure is a major determinant of introduction and establishment"]
+              ]
+            }
+          ]
+        },
+        "pressure": {
+          "lead": "Retail availability as a proxy",
+          "scale": "Proxy · 20 regional stores",
+          "body": "Share of 20 stores stocking each kind of fish.",
+          "interpretation": "Store availability estimates opportunities for release. Actual release counts and the number of fish in each release remain unknown.",
+          "sources": [
+            {
+              "heading": "Survey measure",
+              "quotes": [
+                ["T07", "We surveyed freshwater fish occurrence from 20 aquarium and pet stores between October 2002 and July 2003."],
+                ["T07", "Occurrence frequency was calculated for each taxon as the proportion of stores in which that taxon was present, and was used as a proxy measure of propagule pressure.", "the proportion of stores in which that taxon was present"]
+              ]
+            }
+          ]
+        },
+        "success": {
+          "lead": "Species counts",
+          "scale": "Count · 6 bins of 50 taxa",
+          "body": "How many species per popularity group were introduced or established?",
+          "interpretation": "The researchers counted species at two stages. These counts alone cannot determine the chance of establishment after a particular release.",
+          "sources": [
+            {
+              "heading": "Historical records",
+              "quotes": [
+                ["T06", "We considered records only for deliberate releases from home aquaria. Taxa were considered established even if populations were later eradicated.", "deliberate releases from home aquaria", "even if populations were later eradicated"],
+                ["T09", "Fishes were grouped into categories of 50 based on store occurrence frequency (i.e., the 50 most frequently occurring, 51–100th most frequently occurring, etc)."]
+              ]
+            }
+          ]
+        },
+        "context": {
+          "body": "308 fish taxa in 20 regional stores (2002–2003) and Canada/US records.",
+          "interpretation": "Store sampling was smaller in area and time than continental records (54 of 94 introduced species appeared in stores).",
+          "sources": [
+            {
+              "heading": "Where fish were sold",
+              "quotes": [
+                ["T07", "We surveyed freshwater fish occurrence from 20 aquarium and pet stores between October 2002 and July 2003.", "October 2002 and July 2003"],
+                ["T07", "Stores ranged from small, privately owned retailers to large, North American chains, located between Toronto, Ontario, Canada and Macomb County, Michigan, USA. We recorded 308 fish taxa (see Rixon et al. in press), including 54 reported as introduced.", "308 fish taxa"],
+                ["T08", "The area we surveyed was smaller than for the introduction data, and popularity of some species may change over time."]
+              ]
+            },
+            {
+              "heading": "Where fish were recorded",
+              "quotes": [
+                ["T06", "Introduction and establishment records of aquarium fish into freshwaters of Canada and the USA were obtained primarily using Fuller et al. (1999), Nelson and Paetz (1992) and the United States Geological Survey (USGS) nonindigenous aquatic species database (http://nas.er.usgs.gov/). We considered records only for deliberate releases from home aquaria."],
+                ["T06", "We found 94 fish species reported as introduced, including 34 established."]
+              ]
+            }
+          ]
+        },
+        "evidence": {
+          "lead": "Indirect · binned proxy",
+          "body": "More commonly stocked bins held more introduced (R² = 0.936) and established (R² = 0.674) species.",
+          "reference": "Figure 1, p. 378",
+          "interpretation": "Support is indirect because shop availability stands in for actual releases. Rank 1 represents the most common fish. The downward trend across ranks means the more popular groups had higher counts.",
+          "sources": [
+            {
+              "heading": "Reported association",
+              "quotes": [
+                ["T10", "A strong negative relationship was observed between store frequency and both recorded introduction (R² = 0.936, P < 0.01) and establishment (R² = 0.674, P < 0.05) into freshwater habitats (Figure 1).", "introduction (R² = 0.936, P < 0.01) and establishment (R² = 0.674, P < 0.05)"],
+                ["T15", "This suggests that species more readily available to hobbyists are introduced more frequently and in greater numbers than rare species."],
+                ["T16", "However, we acknowledge our measure of propagule supply, popularity in stores, is removed from actual introduction efforts."]
+              ]
+            },
+            {"heading": "Reading the ranks", "graphic": "Figure 1"}
+          ]
+        }
+      }
+    },
+    "chadwell": {
+      "folder": "chadwell_2008",
+      "name": "Hydrilla",
+      "citation": "Chadwell & Engelhardt (2008)",
+      "art": "plant",
+      "cells": {
+        "hypothesis": {
+          "body": "More fragments help Hydrilla colonize patches of native plants.",
+          "interpretation": "The specific prediction concerns colonization into existing vegetation. A positive response in bare tanks alone would give only partial support for that prediction.",
+          "sources": [
+            {
+              "heading": "Prediction about native vegetation",
+              "quotes": [
+                ["T09", "Complementary to the first two hypotheses, we tested the hypothesis (iii) that increasing propagule availability would increase the invasion success of H. verticillata into pre-existing native vegetation (the propagule pressure hypothesis).", "increasing propagule availability would increase the invasion success"]
+              ]
+            },
+            {
+              "heading": "The two tests",
+              "quotes": [
+                ["T15", "Finally, we predicted that colonization of H. verticillata into existing patches of V. americana would be greater in areas of higher H. verticillata biomass in the field or in greenhouse mesocosms with higher fragment introduction (lending support for the propagule pressure hypothesis)."]
+              ]
+            }
+          ]
+        },
+        "pressure": {
+          "lead": "Field proxy and controlled dose",
+          "scale": "Surrogate + set dose",
+          "body": "Field biomass (g/m²) and 0, 1, 5 or 10 fragments per greenhouse tank.",
+          "interpretation": "The team could control how many fragments entered a tank. In the field, other differences among sites could also explain a relationship with existing biomass.",
+          "sources": [
+            {
+              "heading": "Field estimate",
+              "quotes": [
+                ["T19", "Measurement of propagule flux at the different sites was attempted with little success using methods described in Rybicki et al. (2001); thus existing site H. verticillata biomass, which readily produces propagules through fragmentation, was used as a surrogate for propagule pressure.", "a surrogate for propagule pressure"],
+                ["T21", "To evaluate whether experimental units were indeed placed in high, medium and low densities of existing H. verticillata, we collected all above-ground biomass of each submersed aquatic macrophytes species in four randomly placed 1-m² quadrats at each of the six experimental sites on 17 September 2003."],
+                ["T21", "We later dried all biomass at 60 °C for 24 h and weighed the material."]
+              ]
+            },
+            {
+              "heading": "Greenhouse dose",
+              "quotes": [
+                ["T27", "On 19 August 2003, 10-cm long H. verticillata fragments with 10–20 nodes fragment⁻¹, collected from Little Seneca Lake, Burdette, Maryland, were added to each of the treatments at densities of 0, 1, 5 or 10 fragments mesocosm⁻¹.", "0, 1, 5 or 10 fragments mesocosm⁻¹"]
+              ]
+            }
+          ]
+        },
+        "success": {
+          "lead": "Tuber biomass",
+          "scale": "Dry tuber mass · g m⁻²",
+          "body": "How much dry tuber mass did Hydrilla produce per square metre?",
+          "interpretation": "The researchers kept the outcome in g/m² across both tests. The standing plant mass used to estimate arrivals in the field and the mass of tubers produced in trays play different roles.",
+          "sources": [
+            {
+              "heading": "Field trays",
+              "quotes": [
+                ["T24", "The content of each tray was sifted to separate the substrate from the plant material. Biomass was separated into tubers, turions and above-ground biomass for H. verticillata and total biomass for V. americana. All vegetative material was dried for 24 h at 60 °C and then weighed.", "tubers", "dried for 24 h at 60 °C and then weighed"],
+                ["T30", "All biomass measurements were recorded as 100% dry matter."]
+              ]
+            },
+            {
+              "heading": "Greenhouse tanks",
+              "quotes": [
+                ["T28", "Biomass was sifted and separated into tubers, turions and above-ground biomass for H. verticillata and total biomass for V. americana. All samples were dried for 24 h at 60 °C and then weighed.", "tubers", "dried for 24 h at 60 °C and then weighed"],
+                ["T30", "All biomass measurements were recorded as 100% dry matter."]
+              ]
+            }
+          ]
+        },
+        "context": {
+          "body": "Six tidal sites (Jun–Sep 2003) and 48 greenhouse tanks across bare, plastic, and live-plant treatments.",
+          "interpretation": "Plastic plants separate physical structure from live Vallisneria. Key measured field–tank difference: ~4× higher water-column phosphorus in the field, plus tidal depth and exchange.",
+          "sources": [
+            {
+              "heading": "Tidal freshwater",
+              "quotes": [
+                ["T11", "We conducted the field research in summer 2003 at the Otter Point Creek National Estuarine Research Reserve, Abingdon, Maryland, USA (39°27′N, 76°16′W). This water body in the upper Chesapeake Bay contains 106 ha of tidal freshwater habitat.", "tidal freshwater habitat"],
+                ["T20", "All of the trays were transported to the field location on 28 June 2003 and immediately placed in the experiment sites.", "28 June 2003"],
+                ["T23", "on 17 September 2003, all trays were collected, sealed in plastic bags and transported intact to the laboratory.", "17 September 2003"],
+                ["T31", "Mean above-ground H. verticillata biomass at each of the six sites ranged from 20·4 to 71·5 g m⁻²."],
+                ["T31", "The tidal range from 25 July to 26 July 2003 at the six sites averaged 58 cm. The mean depth at the sites was 45 cm at low tide and 103 cm at high tide.", "averaged 58 cm"],
+                ["T31", "Water current velocities measured throughout a 24-h period at the six sites never exceeded 0·02 m s⁻¹."]
+              ]
+            },
+            {
+              "heading": "Treatments & field–tank differences",
+              "quotes": [
+                ["T20", "Five replicates of each Bare, Plastic and Vallisneria treatment were randomly placed in each site."],
+                ["T26", "To control environmental conditions and regulate propagule input, we replicated the field experiment in greenhouse mesocosms (26 cm diameter × 36 cm height) using 16 unplanted mesocosms as controls (Bare), 16 mesocosms planted with V. americana (Vallisneria) and 16 mesocosms planted with the plastic plants (Plastic)."],
+                ["T27", "We began the experiment on 23 May 2003.", "23 May 2003"],
+                ["T40", "Total phosphorus concentrations in the field were approximately four times that of the greenhouse experiment.", "approximately four times"]
+              ]
+            }
+          ]
+        },
+        "evidence": {
+          "lead": "Conditional · setting & vegetation",
+          "conditional": true,
+          "body": "Positive field correlation (some Vallisneria trays had tubers); live Vallisneria tanks had none.",
+          "reference": "Figures 4 and 6, pp. 519–520",
+          "interpretation": "Hydrilla formed tubers alongside live Vallisneria in some field trays (Fig. 4). In the greenhouse, support depended on vegetation. More fragments increased tuber mass in bare tanks and those with plastic plants. With live Vallisneria, no tubers formed at any dose (Fig. 6).",
+          "sources": [
+            {
+              "heading": "Field association",
+              "quotes": [
+                ["T36", "Hydrilla verticillata tuber biomass accumulation in trays was positively correlated with existing above-ground H. verticillata biomass at the six sites (Spearman correlation, rs = 0·376, n = 89, P < 0·001).", "positively correlated", "rs = 0·376, n = 89, P < 0·001"]
+              ],
+              "graphic": "Figure 4"
+            },
+            {
+              "heading": "Greenhouse exception",
+              "quotes": [
+                ["T42", "Increasing propagule numbers enhanced the success of H. verticillata colonization measured as tuber biomass accumulation (ANOVA, F2,41 = 4·32, P = 0·02; Fig. 6) in the Plastic and Bare treatments. No tubers were produced in the Vallisneria treatment irrespective of how many fragments were introduced.", "F2,41 = 4·32, P = 0·02", "No tubers were produced in the Vallisneria treatment"]
+              ],
+              "graphic": "Figure 6"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

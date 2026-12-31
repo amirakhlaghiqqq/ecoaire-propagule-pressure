@@ -1,0 +1,598 @@
+<section id="hypothesis" class="opening" tabindex="-1" aria-labelledby="opening-title">
+  <div class="opening-copy">
+    <p class="subject">The propagule pressure hypothesis</p>
+    <h1 id="opening-title">Does greater introduction pressure favor invasion?</h1>
+    <p class="definition">Propagule pressure describes the supply of individuals or plant fragments to a new environment. The hypothesis predicts greater invasion success when that pressure is higher.</p>
+    <p class="preview">Three freshwater studies put this idea to the test. Each had to decide how to measure pressure and what to count as success.</p>
+    <div class="actions">
+      <a class="action action-primary" href="#papers">Explore the story ↓</a>
+      <a class="action action-secondary" href="#compare">Compare studies</a>
+    </div>
+  </div>
+  <figure class="freshwater hero-figure">
+    <div class="hero-frame">
+      <img src="{{hero-fish.png}}" width="1024" height="512"
+           alt="Two shoals of scowling fish in helmets approach the same bank. The shoal on the left has few arrivals; the shoal on the right has many.">
+      <span class="hero-vs" aria-hidden="true">vs</span>
+    </div>
+    <figcaption class="hero-labels">
+      <span>Few arrivals</span>
+      <span>Many arrivals</span>
+    </figcaption>
+  </figure>
+</section>
+<section id="papers" class="study-index" tabindex="-1" aria-labelledby="papers-title">
+  <h2 id="papers-title">Three ways to test the hypothesis</h2>
+  <div class="study-links">
+    <a href="#drake"><svg aria-hidden="true"><use href="#flea"/></svg><strong>Water fleas</strong><span>Drake et al. (2005)</span><span>Control the arrivals ↓</span></a>
+    <a href="#duggan"><svg aria-hidden="true"><use href="#fish"/></svg><strong>Aquarium fish</strong><span>Duggan et al. (2006)</span><span>Find a proxy ↓</span></a>
+    <a href="#chadwell"><svg aria-hidden="true"><use href="#plant"/></svg><strong>Hydrilla</strong><span>Chadwell &amp; Engelhardt (2008)</span><span>Compare two settings ↓</span></a>
+  </div>
+</section>
+
+<section id="drake" class="chapter drake-story" tabindex="-1" aria-labelledby="drake-title">
+  <div class="chapter-intro">
+    <div class="chapter-intro-copy">
+      <header class="chapter-heading">
+        <p class="subject">Water fleas · Drake et al. (2005) · Study 1 of 3</p>
+        <h2 id="drake-title">Bigger groups, or more frequent arrivals?</h2>
+      </header>
+
+      <!-- Scene 1: Main Question -->
+      <article id="drake-question" class="scene scene-question-tight" data-reveal>
+        <p class="scene-tag">01 · The main question</p>
+        <h3>Does the rhythm of arrivals matter, or only the average rate?</h3>
+        <p>Drake and colleagues introduced <strong>water fleas</strong> (<i>Daphnia magna</i>) into freshwater containers on different schedules. Adding a few often or many occasionally can deliver the exact same total supply — so they tested whether overall <strong>immigration rate</strong> (size × frequency) drives persistence, and whether <strong>group size</strong> or <strong>release frequency</strong> adds anything extra.</p>
+        <button class="source-action" data-source="drake:hypothesis" type="button">What the authors tested · pp. 480–481</button>
+      </article>
+    </div>
+    <figure class="freshwater chapter-plate">
+      <img src="{{drake-plate.jpg}}" width="960" height="720"
+           alt="Watercolor illustration of two clear glass greenhouse jars on a wooden table. A pipette drops two water fleas into the left jar and a larger cluster into the right jar.">
+    </figure>
+  </div>
+
+  <!-- Scene 2: Experiment Setting (silent, self-playing 8-day demonstration) -->
+  <article id="drake-setting" class="scene scene-setting" data-reveal>
+    <div class="scene-head">
+      <p class="scene-tag">02 · The experiment setting</p>
+      <h3>112 greenhouse jars, tracked daily for 41 days</h3>
+      <p>Each ~750 mL groundwater container received parthenogenetic female <i>D. magna</i> under one of <strong>16 schedules</strong>: 4 group sizes (2, 4, 6, or 8) × 4 intervals (every 2, 4, 6, or 8 days), with 7 replicates per schedule. Here is how two schedules with the same average rate unfold:</p>
+    </div>
+
+    <div class="jar-stage" id="drake-demo">
+      <div class="jar-canvas">
+        <svg id="drake-jars-svg" viewBox="0 0 680 308" role="img" aria-labelledby="drake-jars-title drake-jars-desc">
+          <title id="drake-jars-title">Two watercolor-style freshwater jars comparing planned release schedules over 8 days</title>
+          <desc id="drake-jars-desc">Left jar receives 2 water fleas on days 1, 3, 5, and 7. Right jar receives 8 water fleas on day 1. By day 8, both jars have received 8 planned additions — an average of 1 arrival per day.</desc>
+          <defs>
+            <linearGradient id="water-grad-a" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#c3dede" stop-opacity=".86"/>
+              <stop offset="60%" stop-color="#96c3c6" stop-opacity=".9"/>
+              <stop offset="100%" stop-color="#75a3a9" stop-opacity=".95"/>
+            </linearGradient>
+            <linearGradient id="water-grad-b" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#cadcc8" stop-opacity=".84"/>
+              <stop offset="60%" stop-color="#94bfb3" stop-opacity=".9"/>
+              <stop offset="100%" stop-color="#6e9a91" stop-opacity=".95"/>
+            </linearGradient>
+            <linearGradient id="glass-shine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#fffef9" stop-opacity=".55"/>
+              <stop offset="30%" stop-color="#fffef9" stop-opacity=".08"/>
+              <stop offset="100%" stop-color="#fffef9" stop-opacity="0"/>
+            </linearGradient>
+            <g id="mini-flea">
+              <ellipse cx="0" cy="0" rx="11.5" ry="7.8" fill="#df9142" stroke="#3f2f1f" stroke-width="1.5"/>
+              <path d="M-3 -3.5 q4-2.5 8 0" fill="none" stroke="#f7cf92" stroke-width="1.4" stroke-linecap="round"/>
+              <ellipse cx="-2.5" cy="0.5" rx="3.5" ry="2.2" fill="#c7752b" opacity=".55"/>
+              <circle cx="7.4" cy="-2.1" r="1.9" fill="#261f16"/>
+              <circle cx="7.9" cy="-2.6" r=".6" fill="#fff"/>
+              <path d="M-10.5 -1.4l-6.2-3.4m6.2 2.1l-6.6 1.2" stroke="#3f2f1f" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M8.8 1.5c4.2 1.8 6.4 4.8 7 7.8m-3-6.6c2.6 3 2.8 6.1 2.2 8.4" fill="none" stroke="#3f2f1f" stroke-width="1.35" stroke-linecap="round"/>
+              <path d="M-1.5 6.8l-1.5 3.8m4-3.4l-0.6 3.8m3.6-4.2l0.6 3.6" stroke="#3f2f1f" stroke-width="1.2" stroke-linecap="round"/>
+            </g>
+          </defs>
+
+          <!-- Background parchment wash -->
+          <rect x="0" y="0" width="680" height="308" rx="10" fill="#f7f1e3"/>
+          <ellipse cx="202" cy="260" rx="126" ry="13" fill="#c9bfa5" opacity=".45"/>
+          <ellipse cx="478" cy="260" rx="126" ry="13" fill="#c9bfa5" opacity=".45"/>
+
+          <!-- Left Jar: 2 every 2 days -->
+          <g transform="translate(95 62)">
+            <path d="M22 68 q40-10 85-1 t85 0 v115 q0 14-14 14 H36 q-14 0-14-14 Z" fill="url(#water-grad-a)"/>
+            <path d="M22 68 q40-10 85-1 t85 0" fill="none" stroke="#fffef6" stroke-width="2.4" opacity=".75"/>
+            <path d="M22 14 v168 q0 14 14 14 h142 q14 0 14-14 V14" fill="none" stroke="#3f3b31" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M12 14 h190" stroke="#3f3b31" stroke-width="5" stroke-linecap="round"/>
+            <path d="M12 14 h190" stroke="#6f6755" stroke-width="1.6" stroke-linecap="round" transform="translate(0 -2)"/>
+            <path d="M31 24 v158 q0 8 8 8 h14 V24 Z" fill="url(#glass-shine)"/>
+            <path d="M52 183 q22-8 50-3 t68 2" fill="none" stroke="#4f7476" stroke-width="1.4" opacity=".5"/>
+            <g id="jar-a-fleas"></g>
+            <g id="jar-a-drop"></g>
+          </g>
+
+          <!-- Right Jar: 8 every 8 days -->
+          <g transform="translate(371 62)">
+            <path d="M22 68 q40-10 85-1 t85 0 v115 q0 14-14 14 H36 q-14 0-14-14 Z" fill="url(#water-grad-b)"/>
+            <path d="M22 68 q40-10 85-1 t85 0" fill="none" stroke="#fffef6" stroke-width="2.4" opacity=".75"/>
+            <path d="M22 14 v168 q0 14 14 14 h142 q14 0 14-14 V14" fill="none" stroke="#3f3b31" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M12 14 h190" stroke="#3f3b31" stroke-width="5" stroke-linecap="round"/>
+            <path d="M12 14 h190" stroke="#6f6755" stroke-width="1.6" stroke-linecap="round" transform="translate(0 -2)"/>
+            <path d="M31 24 v158 q0 8 8 8 h14 V24 Z" fill="url(#glass-shine)"/>
+            <path d="M52 183 q22-8 50-3 t68 2" fill="none" stroke="#4d736b" stroke-width="1.4" opacity=".5"/>
+            <g id="jar-b-fleas"></g>
+            <g id="jar-b-drop"></g>
+          </g>
+
+          <!-- Quiet ink headers -->
+          <text x="202" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#2e3128">2 every 2 days</text>
+          <text x="202" y="53" text-anchor="middle" font-size="13" fill="#5e6253" id="jar-a-count">Added by day 8: 8 individuals</text>
+          <text x="478" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#2e3128">8 every 8 days</text>
+          <text x="478" y="53" text-anchor="middle" font-size="13" fill="#5e6253" id="jar-b-count">Added by day 8: 8 individuals</text>
+
+          <!-- Center badge -->
+          <g transform="translate(340 164)">
+            <circle r="22" fill="#fcf8ee" stroke="#c8be9f" stroke-width="1.5"/>
+            <text text-anchor="middle" y="5" font-size="12" font-weight="700" fill="#5a5645" id="jar-vs-label">=</text>
+          </g>
+
+          <!-- Day ribbon footer -->
+          <text x="340" y="292" text-anchor="middle" font-size="14" font-weight="600" fill="#3a4538" id="drake-day-summary">Day 8 of 8 · Both jars received 8 additions (1 arrival/day on average)</text>
+        </svg>
+
+        <div class="timeline-strip" aria-hidden="true">
+          <div class="timeline-row timeline-days">
+            <span class="timeline-name"></span>
+            <div class="timeline-cells" id="timeline-header"></div>
+          </div>
+          <div class="timeline-row">
+            <span class="timeline-name">2 every 2 days</span>
+            <div class="timeline-cells" id="timeline-a"></div>
+          </div>
+          <div class="timeline-row">
+            <span class="timeline-name">8 every 8 days</span>
+            <div class="timeline-cells" id="timeline-b"></div>
+          </div>
+        </div>
+      </div>
+      <p class="jar-note">Planned additions only (extinct jars received no further releases). Showing 2 of the 16 schedules from Table 1.</p>
+    </div>
+
+    <div class="setting-footnotes">
+      <button class="source-action" data-source="drake:pressure" type="button">Release schedules · Table 1, pp. 480–481</button>
+      <button class="source-action" data-source="drake:context" type="button">Container setup &amp; protocol · Methods §2(a), p. 480</button>
+    </div>
+  </article>
+
+  <!-- Scene 3: Final Results -->
+  <article id="drake-results" class="scene scene-results" data-reveal>
+    <div class="scene-copy">
+      <p class="scene-tag">03 · What the paper found</p>
+      <h3>Overall rate drove persistence on day 41</h3>
+      <ul class="result-list">
+        <li><strong>Higher immigration rate raised persistence</strong> (Kendall’s <i>τ</i> = 0.28, <i>p</i> &lt; 0.0001; logistic regression <i>p</i> = 0.009).</li>
+        <li><strong>Size and frequency added no detectable extra effect</strong> on persistence once rate was included (α = 0.05; only 12 extinctions across 112 jars) — nor on time to extinction.</li>
+        <li>Of <strong>112 populations</strong>, <strong>12 went extinct (10.7%)</strong>, averaging 13.2 days to extinction (s.d. = 13.3).</li>
+      </ul>
+      <p class="result-aside">Separate outcome: for <em>final population size</em> on day 41, frequency did add a positive effect (<i>p</i> = 0.007), while group size did not (<i>p</i> = 0.928).</p>
+      <button class="source-action" data-source="drake:evidence" type="button">Persistence &amp; final size · Results §3(a–b), p. 481</button>
+    </div>
+    <figure class="field-card outcome-card" aria-labelledby="waffle-caption">
+      <div class="waffle-grid" id="drake-waffle" role="img" aria-label="Grid of 112 populations: 100 persisted through day 41 and 12 went extinct."></div>
+      <div class="waffle-legend">
+        <span><i class="swatch swatch-live"></i> 100 persisted (89.3%)</span>
+        <span><i class="swatch swatch-extinct"></i> 12 extinct (10.7%)</span>
+      </div>
+      <figcaption id="waffle-caption">Totals across all 112 populations in Results §3(b) (not mapped to specific treatments).</figcaption>
+    </figure>
+  </article>
+
+  <!-- Scene 4: Interpretation -->
+  <article id="drake-interpretation" class="scene scene-interpretation" data-reveal>
+    <p class="scene-tag">04 · Interpretation &amp; takeaway</p>
+    <h3>In this lab setup, “how many per day” mattered — with one key caveat</h3>
+    <div class="interpretation-columns">
+      <div class="interp-block">
+        <h4>What this tells us</h4>
+        <p>For short-term persistence of <i>Daphnia magna</i> in controlled containers, propagule pressure acted primarily through the <strong>average immigration rate</strong> (size × frequency), rather than a separate bonus for big pulses or frequent drops.</p>
+      </div>
+      <div class="interp-block">
+        <h4>Key caveat</h4>
+        <p>Surviving containers kept receiving new water fleas through day 41 (extinct jars received none). This tests <strong>persistence under ongoing arrivals</strong>, not self-sustainability after introductions stop.</p>
+        <button class="source-action" data-source="drake:success" type="button">Persistence definition · pp. 480–481</button>
+      </div>
+    </div>
+    <p class="chapter-bridge">In a greenhouse, Drake could control every jar. <a href="#duggan">Next: how do you test propagule pressure when you can’t see the releases? ↓</a></p>
+  </article>
+</section>
+
+<section id="duggan" class="chapter duggan-story" tabindex="-1" aria-labelledby="duggan-title">
+  <div class="chapter-intro">
+    <div class="chapter-intro-copy">
+      <header class="chapter-heading">
+        <p class="subject">Aquarium fish · Duggan et al. (2006) · Study 2 of 3</p>
+        <h2 id="duggan-title">Does propagule pressure explain which aquarium fish get introduced and established?</h2>
+      </header>
+
+      <!-- Scene 1: Main Question -->
+      <article id="duggan-question" class="scene scene-question-tight" data-reveal>
+        <p class="scene-tag">01 · The main question</p>
+        <h3>Does higher propagule pressure increase both introduction and establishment?</h3>
+        <p>When pet owners release unwanted aquarium fish into lakes and rivers, nobody is there to count the releases. Duggan and colleagues tested whether <strong>propagule pressure</strong> is a major determinant of which aquarium fish are <strong>introduced</strong> into Canadian and US freshwaters — and which go on to <strong>establish</strong> populations (alongside taxonomic identity and adult fish size).</p>
+        <button class="source-action" data-source="duggan:hypothesis" type="button">Research question &amp; pathway · pp. 377–378</button>
+      </article>
+    </div>
+    <figure class="freshwater chapter-plate">
+      <img src="{{duggan-plate.jpg}}" width="960" height="720"
+           alt="Watercolor illustration transitioning through mist from two pet-store aquarium tanks holding orange and striped fish to a wild freshwater lake where three orange fish swim among reeds.">
+    </figure>
+  </div>
+
+  <!-- Scene 2: Study Design (where the pet-store proxy enters) -->
+  <article id="duggan-setting" class="scene scene-setting" data-reveal>
+    <div class="scene-head">
+      <p class="scene-tag">02 · The study design</p>
+      <h3>Using pet-store popularity as a proxy for uncounted releases</h3>
+      <p>Because real release events were never recorded, the team linked a regional survey of <strong>20 aquarium stores</strong> to historical introduction and establishment databases from Canada and the United States — leaving an unobserved gap in the middle.</p>
+    </div>
+
+    <figure class="pipeline-stage" aria-labelledby="pipeline-caption">
+      <svg viewBox="0 0 880 264" role="img" aria-labelledby="duggan-pipe-title duggan-pipe-desc">
+        <title id="duggan-pipe-title">Four-stage data pipeline from pet stores to established freshwater fish</title>
+        <desc id="duggan-pipe-desc">Stage 1: 20 surveyed pet stores with 308 fish taxa (measured proxy). Stage 2: home aquaria to wild releases (unobserved gap; actual release sizes and frequencies unknown). Stage 3: historical Canada and US records with 94 introduced species (54 found in stores, 40 not). Stage 4: 34 established species.</desc>
+        <defs>
+          <linearGradient id="tank-water" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#c9e0de"/>
+            <stop offset="100%" stop-color="#8bb8b4"/>
+          </linearGradient>
+          <linearGradient id="river-water" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#bfd8cc"/>
+            <stop offset="100%" stop-color="#6fa294"/>
+          </linearGradient>
+          <clipPath id="stage1-tank-clip">
+            <rect x="44" y="62" width="136" height="68" rx="4"/>
+          </clipPath>
+          <clipPath id="stage3-tank-clip">
+            <rect x="480" y="62" width="136" height="68" rx="4"/>
+          </clipPath>
+          <clipPath id="stage4-tank-clip">
+            <rect x="698" y="62" width="138" height="68" rx="4"/>
+          </clipPath>
+          <g id="pipe-fish-small">
+            <ellipse cx="0" cy="0" rx="11" ry="6.2" fill="#dc9248" stroke="#3f2f1f" stroke-width="1.3"/>
+            <path d="M-10.2 0l-6.2-4.6v9.2Z" fill="#dc9248" stroke="#3f2f1f" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M-3 -5.5q4-4.2 8.5-.2" fill="#e5ad6e" stroke="#3f2f1f" stroke-width="1.1"/>
+            <circle cx="6.2" cy="-1.2" r="1.4" fill="#251f17"/>
+          </g>
+        </defs>
+
+        <!-- Parchment backdrop -->
+        <rect x="0" y="0" width="880" height="264" rx="12" fill="#f7f1e3"/>
+
+        <!-- Card outlines & illustrations (crisp, unclipped strokes) -->
+        <g>
+          <!-- Stage 1 card: 20 pet stores -->
+          <rect x="20" y="34" width="184" height="196" rx="9" fill="#fffdf7" stroke="#6f877f" stroke-width="1.8"/>
+          <rect x="44" y="62" width="136" height="68" rx="4" fill="#e8f2f0"/>
+          <g clip-path="url(#stage1-tank-clip)">
+            <path d="M44 84q34-6 68 0t68 0v46H44Z" fill="url(#tank-water)"/>
+            <use href="#pipe-fish-small" transform="translate(84 103) scale(.85)"/>
+            <use href="#pipe-fish-small" transform="translate(128 96) scale(.75) rotate(-6)"/>
+            <use href="#pipe-fish-small" transform="translate(114 116) scale(.62) rotate(5)"/>
+          </g>
+          <rect x="44" y="62" width="136" height="68" rx="4" fill="none" stroke="#424034" stroke-width="2"/>
+          <path d="M40 62h144" stroke="#424034" stroke-width="3.2" stroke-linecap="round"/>
+
+          <!-- Arrow 1 -> 2 (dashed: unobserved subset) -->
+          <path d="M210 132h22" stroke="#9e7441" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round"/>
+          <path d="M227 126l6 6-6 6" fill="none" stroke="#9e7441" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Stage 2 card: Unobserved releases (dashed amber) -->
+          <rect x="238" y="34" width="184" height="196" rx="9" fill="#fcf5e3" stroke="#b07b3c" stroke-width="2" stroke-dasharray="6 5"/>
+          <circle cx="330" cy="96" r="30" fill="#f7ebd0" stroke="#b07b3c" stroke-width="1.6" stroke-dasharray="4 4"/>
+          <path d="M294 96h-22m116 0h-22" stroke="#b07b3c" stroke-width="1.4" stroke-dasharray="3 4"/>
+
+          <!-- Arrow 2 -> 3 (dashed: unknown release effort) -->
+          <path d="M428 132h22" stroke="#9e7441" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round"/>
+          <path d="M445 126l6 6-6 6" fill="none" stroke="#9e7441" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Stage 3 card: Historical records -->
+          <rect x="456" y="34" width="184" height="196" rx="9" fill="#fffdf7" stroke="#5f8679" stroke-width="1.8"/>
+          <rect x="480" y="62" width="136" height="68" rx="4" fill="#edf4ec"/>
+          <g clip-path="url(#stage3-tank-clip)">
+            <path d="M480 86q34-7 68 0t68 0v44H480Z" fill="url(#river-water)"/>
+            <path d="M480 106q30-8 68 2t68-1v23H480Z" fill="#578c7e" opacity=".65"/>
+            <use href="#pipe-fish-small" transform="translate(526 102) scale(.8)"/>
+            <use href="#pipe-fish-small" transform="translate(574 96) scale(.68) rotate(-4)"/>
+          </g>
+          <rect x="480" y="62" width="136" height="68" rx="4" fill="none" stroke="#424034" stroke-width="2"/>
+
+          <!-- Arrow 3 -> 4 (solid subset arrow) -->
+          <path d="M646 132h22" stroke="#2d6f6a" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M663 126l6 6-6 6" fill="none" stroke="#2d6f6a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Stage 4 card: Established -->
+          <rect x="674" y="34" width="186" height="196" rx="9" fill="#eff6f2" stroke="#2d6f6a" stroke-width="2"/>
+          <rect x="698" y="62" width="138" height="68" rx="4" fill="#e5f1ec"/>
+          <g clip-path="url(#stage4-tank-clip)">
+            <path d="M698 86q34-6 69 0t69 0v44H698Z" fill="url(#river-water)"/>
+            <path d="M698 112q35-5 69 2t69-2v18H698Z" fill="#578c7e" opacity=".52"/>
+            <!-- Rooted aquatic plants tucked cleanly at corners -->
+            <path d="M713 130q-4-14 1-24m2 24q3-16 8-22m-3 22q6-10 10-14" fill="none" stroke="#2d6148" stroke-width="2" stroke-linecap="round"/>
+            <path d="M821 130q3-14-2-23m-3 23q-4-12-9-17" fill="none" stroke="#2d6148" stroke-width="2" stroke-linecap="round"/>
+            <use href="#pipe-fish-small" transform="translate(768 100) scale(.86)"/>
+          </g>
+          <rect x="698" y="62" width="138" height="68" rx="4" fill="none" stroke="#2f524c" stroke-width="2"/>
+        </g>
+
+        <!-- Crisp text labels (outside displacement filter) -->
+        <!-- Stage badges -->
+        <text x="112" y="23" text-anchor="middle" font-size="11" font-weight="700" fill="#2c635f" letter-spacing=".5">MEASURED PROXY</text>
+        <text x="330" y="23" text-anchor="middle" font-size="11" font-weight="700" fill="#925e21" letter-spacing=".5">UNOBSERVED GAP</text>
+        <text x="548" y="23" text-anchor="middle" font-size="11" font-weight="700" fill="#2c635f" letter-spacing=".5">RECORDED DATA</text>
+        <text x="767" y="23" text-anchor="middle" font-size="11" font-weight="700" fill="#17594e" letter-spacing=".5">RECORDED SUBSET</text>
+
+        <!-- Question mark in Stage 2 -->
+        <text x="330" y="109" text-anchor="middle" font-size="38" font-weight="700" fill="#8f5b20">?</text>
+
+        <!-- Stage 1 text -->
+        <text x="112" y="156" text-anchor="middle" font-size="15.5" font-weight="700" fill="#22302c">20 pet stores</text>
+        <text x="112" y="177" text-anchor="middle" font-size="13" fill="#465550">308 fish taxa</text>
+        <text x="112" y="196" text-anchor="middle" font-size="12" fill="#5f6c66">Ontario–Michigan</text>
+        <text x="112" y="213" text-anchor="middle" font-size="12" fill="#5f6c66">(Oct 2002–Jul 2003)</text>
+
+        <!-- Stage 2 text -->
+        <text x="330" y="156" text-anchor="middle" font-size="15.5" font-weight="700" fill="#5a3b16">Actual releases</text>
+        <text x="330" y="177" text-anchor="middle" font-size="13" fill="#6b4e29">Size &amp; frequency</text>
+        <text x="330" y="196" text-anchor="middle" font-size="13" fill="#6b4e29">unknown</text>
+        <text x="330" y="214" text-anchor="middle" font-size="11.5" fill="#826745">(Only a subset released)</text>
+
+        <!-- Stage 3 text -->
+        <text x="548" y="156" text-anchor="middle" font-size="15.5" font-weight="700" fill="#22302c">94 introduced</text>
+        <text x="548" y="177" text-anchor="middle" font-size="13" fill="#465550">Canada &amp; US records</text>
+        <text x="548" y="196" text-anchor="middle" font-size="12" fill="#5f6c66">54 seen in stores</text>
+        <text x="548" y="213" text-anchor="middle" font-size="12" fill="#5f6c66">40 not in survey</text>
+
+        <!-- Stage 4 text -->
+        <text x="767" y="156" text-anchor="middle" font-size="15.5" font-weight="700" fill="#17443c">34 established</text>
+        <text x="767" y="177" text-anchor="middle" font-size="13" fill="#3b5750">Self-reproducing</text>
+        <text x="767" y="196" text-anchor="middle" font-size="12" fill="#526a63">Counted even if</text>
+        <text x="767" y="213" text-anchor="middle" font-size="12" fill="#526a63">later eradicated</text>
+
+        <!-- Footer note inside plate -->
+        <text x="440" y="250" text-anchor="middle" font-size="12.5" fill="#585446">Scale mismatch: 20 regional stores stand in for historical aquarium-release records across all of Canada and the US.</text>
+      </svg>
+      <figcaption id="pipeline-caption">Popularity was measured as the proportion of surveyed stores stocking each taxon, then ranked from 1 (most common) to 308 (least common).</figcaption>
+    </figure>
+
+    <div class="setting-footnotes">
+      <button class="source-action" data-source="duggan:pressure" type="button">Store survey proxy · p. 378</button>
+      <button class="source-action" data-source="duggan:context" type="button">Survey area &amp; freshwater databases · p. 378</button>
+    </div>
+  </article>
+
+  <!-- Scene 3: Final Results (Figure 1 directly on screen) -->
+  <article id="duggan-results" class="scene scene-results-wide" data-reveal>
+    <div class="scene-copy">
+      <p class="scene-tag">03 · What the paper found</p>
+      <h3>More popular groups had more introduced and established species</h3>
+      <ul class="result-list">
+        <li><strong>Introduced species (● filled circles):</strong> negative relationship reported across the 6 popularity bins (<i>R</i>² = 0.936, <i>P</i> &lt; 0.01).</li>
+        <li><strong>Established species (○ open circles):</strong> lower <i>R</i>² negative relationship reported across the same 6 bins (<i>R</i>² = 0.674, <i>P</i> &lt; 0.05).</li>
+        <li><strong>Reading tip:</strong> rank <strong>1–50</strong> on the left is the <em>most common</em> group in stores — so the downward slope means popular groups included more recorded introduced and established species.</li>
+      </ul>
+      <p class="result-aside">Separate finding: introduced and established fish also tended to have larger maximum lengths (median 24.2 and 15.5 cm vs. 12 cm across all store taxa), though larger fish are also easier to detect.</p>
+      <button class="source-action" data-source="duggan:evidence" type="button">Published association · Figure 1, pp. 378, 380</button>
+    </div>
+    <div class="field-card chart-card">
+      <div id="fish-chart"></div>
+    </div>
+  </article>
+
+  <!-- Scene 4: Interpretation -->
+  <article id="duggan-interpretation" class="scene scene-interpretation" data-reveal>
+    <p class="scene-tag">04 · Interpretation &amp; takeaway</p>
+    <h3>Indirect support — because species counts don’t measure release odds</h3>
+    <div class="interpretation-columns">
+      <div class="interp-block">
+        <h4>What this tells us</h4>
+        <p>Across the 6 popularity bins, groups with more commonly stocked fish also contained more recorded introduced and established species. This pattern is <em>consistent</em> with a role for propagule pressure, but remains <strong>indirect</strong> because actual releases were never measured.</p>
+      </div>
+      <div class="interp-block">
+        <h4>Key caveat</h4>
+        <p>These are <strong>species counts aggregated into 6 bins of 50, not per-release probabilities</strong>. Actual release sizes and frequencies remain unknown, and climate mismatch, species traits (e.g., hardiness), and detection bias can also shape the records.</p>
+        <button class="source-action" data-source="duggan:success" type="button">Species counts · p. 378</button>
+      </div>
+    </div>
+    <p class="chapter-bridge">Drake controlled every jar; Duggan relied on a proxy across two countries. <a href="#chadwell">Next: what happens when one study tests a proxy in the wild and a known dose in tanks? ↓</a></p>
+  </article>
+</section>
+
+<section id="chadwell" class="chapter chadwell-story" tabindex="-1" aria-labelledby="chadwell-title">
+  <div class="chapter-intro">
+    <div class="chapter-intro-copy">
+      <header class="chapter-heading">
+        <p class="subject">Hydrilla · Chadwell &amp; Engelhardt (2008) · Study 3 of 3</p>
+        <h2 id="chadwell-title">Does higher propagule pressure help Hydrilla colonize native vegetation?</h2>
+      </header>
+
+      <!-- Scene 1: Main Question -->
+      <article id="chadwell-question" class="scene scene-question-tight" data-reveal>
+        <p class="scene-tag">01 · The main question</p>
+        <h3>Does increasing fragment supply increase colonization into existing native plants?</h3>
+        <p><i>Hydrilla verticillata</i> spreads through floating plant fragments. Alongside two vegetation hypotheses (pre-emption and facilitation), Chadwell and Engelhardt tested whether higher <strong>propagule availability</strong> increases <i>Hydrilla</i> colonization into patches of the native plant <i>Vallisneria americana</i> — running both a tidal field study and a closed greenhouse experiment.</p>
+        <button class="source-action" data-source="chadwell:hypothesis" type="button">Prediction about native vegetation · pp. 516–517</button>
+      </article>
+    </div>
+    <figure class="freshwater chapter-plate">
+      <img src="{{chadwell-plate.jpg}}" width="960" height="720"
+           alt="Watercolor underwater cross-section showing delicate whorled Hydrilla fragments drifting across bare sandy sediment toward a dense stand of smooth ribbon-like native Vallisneria.">
+    </figure>
+  </div>
+
+  <!-- Scene 2: Two Experiments, Two Measures of Pressure -->
+  <article id="chadwell-setting" class="scene scene-setting" data-reveal>
+    <div class="scene-head">
+      <p class="scene-tag">02 · The two experiments</p>
+      <h3>Same vegetation treatments, two different measures of propagule pressure</h3>
+      <p>Both settings compared three tray/tank treatments — <strong>Bare sediment</strong>, <strong>Plastic look-alikes</strong>, and <strong>live <i>Vallisneria</i></strong> — and scored the same outcome: <strong>dry tuber biomass (g m⁻²)</strong>. What changed between settings was how propagule pressure was measured.</p>
+    </div>
+
+    <figure class="pipeline-stage" aria-labelledby="hydrilla-plate-caption">
+      <svg viewBox="0 0 880 286" role="img" aria-labelledby="hydrilla-svg-title hydrilla-svg-desc">
+        <title id="hydrilla-svg-title">Comparison of field and greenhouse designs in Chadwell and Engelhardt (2008)</title>
+        <desc id="hydrilla-svg-desc">Left: Field experiment at 6 tidal sites (90 trays total across Bare, Plastic, and live Vallisneria); propagule pressure is estimated via existing Hydrilla biomass (20.4 to 71.5 g per square metre). Right: Greenhouse experiment in 48 closed tanks (16 Bare, 16 Plastic, 16 live Vallisneria); propagule pressure is set directly at 0, 1, 5, or 10 fragments per tank. Both measure dry tuber biomass in g per square metre.</desc>
+        <defs>
+          <linearGradient id="tidal-water" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#c6dfd5"/>
+            <stop offset="100%" stop-color="#7aa99a"/>
+          </linearGradient>
+          <linearGradient id="gh-water" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#d2e6de"/>
+            <stop offset="100%" stop-color="#92bfb2"/>
+          </linearGradient>
+          <clipPath id="field-tank-clip">
+            <rect x="44" y="54" width="344" height="84" rx="5"/>
+          </clipPath>
+          <g id="val-tuft">
+            <path d="M0 0q-8-22-4-42m4 42q2-26 7-44m-7 44q11-20 14-36m-14 36q-13-14-16-28" fill="none" stroke="#2d6e4e" stroke-width="2.6" stroke-linecap="round"/>
+          </g>
+          <g id="plastic-tuft">
+            <path d="M0 0q-8-22-4-42m4 42q2-26 7-44m-7 44q11-20 14-36m-14 36q-13-14-16-28" fill="none" stroke="#5f7a80" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="6 3"/>
+          </g>
+          <g id="hyd-frag">
+            <path d="M-9 3q9-6 18-3m-13 0l-2-5m7 4l1-6m5 6l3-4" fill="none" stroke="#3c7333" stroke-width="1.8" stroke-linecap="round"/>
+          </g>
+        </defs>
+
+        <rect x="0" y="0" width="880" height="286" rx="12" fill="#f7f1e3"/>
+
+        <g>
+          <!-- Left panel: Field -->
+          <rect x="22" y="20" width="388" height="202" rx="10" fill="#fffdf7" stroke="#5f8a78" stroke-width="1.8"/>
+          <g clip-path="url(#field-tank-clip)">
+            <rect x="44" y="54" width="344" height="84" fill="url(#tidal-water)"/>
+            <path d="M44 72q44-9 88 0t88 0 88 0 80 0" fill="none" stroke="#fffef6" stroke-width="1.8" opacity=".65"/>
+            <path d="M44 121h344v17H44Z" fill="#9e9571" opacity=".82"/>
+            <!-- Three submerged trays in field -->
+            <rect x="64" y="113" width="76" height="19" rx="2.5" fill="#e9e2ce" stroke="#454032" stroke-width="1.3"/>
+            <rect x="178" y="113" width="76" height="19" rx="2.5" fill="#e9e2ce" stroke="#454032" stroke-width="1.3"/>
+            <use href="#plastic-tuft" transform="translate(216 113) scale(.86)"/>
+            <rect x="292" y="113" width="76" height="19" rx="2.5" fill="#e9e2ce" stroke="#454032" stroke-width="1.3"/>
+            <use href="#val-tuft" transform="translate(330 113) scale(.86)"/>
+            <!-- Floating incoming fragments (ambient flux) -->
+            <use href="#hyd-frag" transform="translate(96 86) rotate(-8)"/>
+            <use href="#hyd-frag" transform="translate(152 78) rotate(12)"/>
+            <use href="#hyd-frag" transform="translate(268 85) rotate(-5)"/>
+            <use href="#hyd-frag" transform="translate(350 76) rotate(9)"/>
+          </g>
+          <rect x="44" y="54" width="344" height="84" rx="5" fill="none" stroke="#40564d" stroke-width="1.6"/>
+
+          <!-- Center switch badge -->
+          <path d="M416 122h48" stroke="#2c6b63" stroke-width="2" stroke-dasharray="4 4"/>
+          <path d="M459 116l7 6-7 6" fill="none" stroke="#2c6b63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Right panel: Greenhouse -->
+          <rect x="470" y="20" width="388" height="202" rx="10" fill="#fffdf7" stroke="#5f8a78" stroke-width="1.8"/>
+          <!-- Tank 1: Bare -->
+          <rect x="494" y="60" width="92" height="78" fill="url(#gh-water)"/>
+          <rect x="494" y="122" width="92" height="16" fill="#9e9571" opacity=".82"/>
+          <use href="#hyd-frag" transform="translate(534 86) rotate(-6) scale(.85)"/>
+          <path d="M494 60v78h92V60" fill="none" stroke="#40564d" stroke-width="1.8"/>
+          <!-- Tank 2: Plastic -->
+          <rect x="618" y="60" width="92" height="78" fill="url(#gh-water)"/>
+          <rect x="618" y="122" width="92" height="16" fill="#9e9571" opacity=".82"/>
+          <use href="#plastic-tuft" transform="translate(664 122) scale(.82)"/>
+          <use href="#hyd-frag" transform="translate(652 80) rotate(8) scale(.85)"/>
+          <path d="M618 60v78h92V60" fill="none" stroke="#40564d" stroke-width="1.8"/>
+          <!-- Tank 3: Vallisneria -->
+          <rect x="742" y="60" width="92" height="78" fill="url(#gh-water)"/>
+          <rect x="742" y="122" width="92" height="16" fill="#9e9571" opacity=".82"/>
+          <use href="#val-tuft" transform="translate(788 122) scale(.82)"/>
+          <use href="#hyd-frag" transform="translate(775 80) rotate(-9) scale(.85)"/>
+          <path d="M742 60v78h92V60" fill="none" stroke="#40564d" stroke-width="1.8"/>
+
+          <!-- Shared bottom outcome bar -->
+          <rect x="130" y="238" width="620" height="34" rx="17" fill="#e6f2ec" stroke="#4a806f" stroke-width="1.5"/>
+        </g>
+
+        <!-- Crisp text labels (outside filter) -->
+        <text x="216" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e4038">Field experiment · 6 tidal sites (Maryland)</text>
+        <text x="102" y="126" text-anchor="middle" font-size="10.5" font-weight="700" fill="#212018">Bare</text>
+        <text x="216" y="126" text-anchor="middle" font-size="10.5" font-weight="700" fill="#212018">Plastic</text>
+        <text x="330" y="126" text-anchor="middle" font-size="10.5" font-weight="700" fill="#212018">Vallisneria</text>
+        <text x="216" y="164" text-anchor="middle" font-size="13" font-weight="700" fill="#1d5b6e">Pressure measure: Field proxy</text>
+        <text x="216" y="183" text-anchor="middle" font-size="12.5" fill="#46544e">Existing Hydrilla biomass (20.4–71.5 g m⁻²)</text>
+        <text x="216" y="202" text-anchor="middle" font-size="11.5" fill="#636b63">Direct flux traps failed · 90 trays placed (n = 89 analyzed)</text>
+
+        <text x="440" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#235a53">SWITCH</text>
+
+        <text x="664" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e4038">Greenhouse experiment · 48 closed tanks</text>
+        <text x="540" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#212018">Bare</text>
+        <text x="664" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#212018">Plastic</text>
+        <text x="788" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#212018">Vallisneria</text>
+        <text x="664" y="164" text-anchor="middle" font-size="13" font-weight="700" fill="#1d5b6e">Pressure measure: Controlled dose</text>
+        <text x="664" y="183" text-anchor="middle" font-size="12.5" fill="#46544e">0, 1, 5, or 10 fragments per tank (10 cm each)</text>
+        <text x="664" y="202" text-anchor="middle" font-size="11.5" fill="#636b63">Single pulse in Aug 2003 · 16 tanks per treatment</text>
+
+        <text x="440" y="260" text-anchor="middle" font-size="13" font-weight="700" fill="#164b42">Shared outcome in both settings: dry tuber biomass (g m⁻²)</text>
+      </svg>
+      <figcaption id="hydrilla-plate-caption">Plastic plants matched canopy light shading (measured), but equal propagule-trapping ability was not tested.</figcaption>
+    </figure>
+
+    <div class="setting-footnotes">
+      <button class="source-action" data-source="chadwell:pressure" type="button">Field proxy &amp; tank doses · pp. 517–518</button>
+      <button class="source-action" data-source="chadwell:context" type="button">Sites, treatments &amp; setting · pp. 516–518, 520</button>
+    </div>
+  </article>
+
+  <!-- Scene 3: Final Results (Figures 4 & 6 side-by-side directly on screen) -->
+  <article id="chadwell-results" class="scene scene-results-duo" data-reveal>
+    <div class="scene-head">
+      <p class="scene-tag">03 · What the paper found</p>
+      <h3>Field trays and greenhouse tanks diverged for live <i>Vallisneria</i></h3>
+    </div>
+
+    <div class="duo-grid">
+      <div class="field-card duo-card">
+        <h4>Field · Figure 4</h4>
+        <div id="plant-field-chart" class="chart-card-inner"></div>
+        <ul class="result-list">
+          <li><strong>Positive overall correlation</strong> with site biomass (Spearman <i>r</i><sub>s</sub> = 0.376, <i>n</i> = 89, <i>P</i> &lt; 0.001), but <strong>non-monotonic</strong> with a treatment interaction (ANCOVA <i>F</i><sub>5,83</sub> = 13.59, <i>P</i> &lt; 0.001).</li>
+          <li><strong>Some live-<i>Vallisneria</i> trays produced tubers</strong> (notably near 66 g m⁻²), though tuber mass dropped back near zero at the highest-biomass site (~71 g m⁻²). Two sites near 20 g m⁻² overlap.</li>
+        </ul>
+      </div>
+
+      <div class="field-card duo-card">
+        <h4>Greenhouse · Figure 6</h4>
+        <div id="plant-chart" class="chart-card-inner"></div>
+        <ul class="result-list">
+          <li><strong>More fragments raised tuber biomass</strong> in Bare and Plastic tanks (ANOVA <i>F</i><sub>2,41</sub> = 4.32, <i>P</i> = 0.02).</li>
+          <li><strong>Live-<i>Vallisneria</i> tanks produced zero tubers</strong> at 1, 5, or 10 fragments — though total <i>Hydrilla</i> biomass still rose slightly from poorly rooted, chlorotic fragments. The 0-fragment control is in Methods, not plotted in Figure 6.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="setting-footnotes">
+      <button class="source-action" data-source="chadwell:evidence" type="button">Field &amp; greenhouse results · Figures 4 and 6, pp. 519–520</button>
+    </div>
+  </article>
+
+  <!-- Scene 4: Interpretation -->
+  <article id="chadwell-interpretation" class="scene scene-interpretation" data-reveal>
+    <p class="scene-tag">04 · Interpretation &amp; takeaway</p>
+    <h3>Conditional support — vegetation and setting shaped tuber production</h3>
+    <div class="interpretation-columns">
+      <div class="interp-block">
+        <h4>What this tells us</h4>
+        <p>Support for the propagule pressure hypothesis was positive in the field proxy correlation and in Bare and Plastic greenhouse tanks, but <strong>failed to appear as tuber production inside closed greenhouse <i>Vallisneria</i> tanks</strong> at the tested doses (1–10 fragments).</p>
+      </div>
+      <div class="interp-block">
+        <h4>Why the settings may have differed</h4>
+        <p>The authors propose three candidate reasons (<em>not isolated separately in this study</em>): lower water-column N and ~4× lower P in closed tanks; continuous field flux exceeding the single ≤10-fragment pulse; and mature vs. immature <i>Vallisneria</i> timing. Field biomass also remains a surrogate, not measured fragment flux.</p>
+        <button class="source-action" data-source="chadwell:success" type="button">Shared tuber outcome · Methods, pp. 517–518</button>
+      </div>
+    </div>
+    <p class="chapter-bridge">All three studies tested the same broad idea — yet measured different things. <a href="#compare">Next: compare all three side by side ↓</a></p>
+  </article>
+</section>

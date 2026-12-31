@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="book" viewBox="0 0 24 24">
+      <path d="M12 6C9 4 5 4 2 4.7v14c3-.8 7-.8 10 1.3 3-2.1 7-2.1 10-1.3v-14C19 4 15 4 12 6v14"/>
+    </symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="ruler" viewBox="0 0 24 24">
+      <path d="M2 16 16 2l6 6-14 14-6-6Zm4-4 3 3m0-6 2 2m1-5 3 3m0-6 2 2"/>
+    </symbol>
+    <symbol id="target" viewBox="0 0 24 24">
+      <circle cx="11" cy="13" r="3"/><path d="M20 11a9 9 0 1 1-7-7m-2 9 6-6m0 0V4l4-3v3h3l-4 3Z"/>
+    </symbol>
+    <linearGradient id="carapace" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f8fcfc"/><stop offset="1" stop-color="#96c7dd"/>
+    </linearGradient>
+    <linearGradient id="scales" x2=".12" y2="1">
+      <stop stop-color="#dd9147"/><stop offset=".48" stop-color="#ffd290"/><stop offset="1" stop-color="#f9f0cf"/>
+    </linearGradient>
+    <pattern id="fishscales" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 0q5 4 0 8m4-12q5 4 0 8t0 8" stroke="#985720" stroke-width=".75" fill="none"/>
+    </pattern>
+    <symbol id="flea" viewBox="0 0 134 100">
+      <ellipse cx="70" cy="49" rx="47" ry="43" fill="#e3f3fa"/>
+      <g fill="#8fbbd1"><circle cx="111" cy="66" r="1.8"/><circle cx="30" cy="67" r="1.4"/><circle cx="24" cy="60" r="1"/><circle cx="102" cy="20" r="1.4"/></g>
+      <g stroke="#225779" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M40 41Q33 28 44 20C56 10 76 16 87 30Q104 48 94 77L101 96 87 81C65 79 48 68 45 53Q45 44 40 41Z" fill="url(#carapace)"/>
+        <path d="M43 40Q54 43 61 29C64 26 60 19 56 18M60 28C87 27 99 60 89 78M53 41C74 43 86 66 87 78M48 43C45 61 68 75 84 78"/>
+        <path d="M61 18C87 21 104 61 91 75M57 39C77 39 86 63 89 75M65 32C74 32 89 42 91 58" stroke-width=".85"/>
+        <path d="M46 35c-3-7 1-13 9-12m-5 15 3-5m1 9c-2 5 4 15 9 15l-4 4" stroke-width="1.15"/>
+        <g fill="#fbf8dc" stroke-width="1.1">
+          <ellipse cx="69" cy="39" rx="5.4" ry="4.3" transform="rotate(32 69 39)"/>
+          <ellipse cx="79" cy="46" rx="5.4" ry="4.3" transform="rotate(46 79 46)"/>
+          <ellipse cx="85" cy="56" rx="5.1" ry="4" transform="rotate(65 85 56)"/>
+        </g>
+        <path d="M57 32 36 15 18 10M35 17 20 18M37 15 26 3M43 21 24 23M45 37 26 40 9 56M26 40 7 45M27 41 17 61M25 42 25 58M51 40 34 52 32 72M34 52 41 68M34 52 27 69M59 30 80 13 106 6M81 13 92 3M81 13 104 15M75 18 96 20M63 32 94 27 123 20M94 27 124 31M96 27 116 38M91 27 107 41"/>
+        <path d="M51 32 36 17M28 42 43 39M59 32 79 15M62 34 94 29M62 47l-8 7m13-3-8 8m12-5-7 9m11-5-7 8m11-3-6 6m8-1-4 4m-10-6-9-3m12 6-8-2m15 6-10-3" stroke-width=".9"/>
+        <circle cx="48" cy="29" r="5.7" fill="#1d4764"/><circle cx="46.4" cy="27.3" r="1.6" fill="white" stroke="none"/>
+        <path d="m92 83 5 7m-4-10 4 7m-6-4 4 5" stroke-width=".75"/>
+      </g>
+    </symbol>
+    <symbol id="fish" viewBox="0 0 134 100">
+      <ellipse cx="65" cy="50" rx="49" ry="43" fill="#fff1d9"/>
+      <g stroke="#84491e" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M42 37Q53 28 55 12L75 18Q82 22 91 41M48 65Q49 77 63 86L84 64M95 48Q104 35 128 26C122 43 118 54 127 73Q108 66 95 56" fill="#efb15e"/>
+        <path d="M56 19 52 31M61 19 59 29M67 21 66 29M72 23V32M77 26 78 35M53 71 59 81M60 71 64 81M66 70 70 77M72 69 75 73M102 47 122 32M103 48 121 41M104 50 120 48M103 52 119 55M102 54 120 64" stroke-width=".9"/>
+        <path d="M5 51Q19 30 48 29C73 27 82 43 101 46L102 55C83 59 74 75 46 72Q23 70 5 51Z" fill="url(#scales)"/>
+        <path d="M34 33Q50 49 37 69C55 77 80 62 92 56V45C73 35 52 25 34 33Z" stroke="none" fill="url(#fishscales)" opacity=".8"/>
+        <path d="M36 31Q56 51 35 70M32 36Q43 48 34 61M6 51Q12 54 19 52M17 60Q21 61 25 59"/>
+        <path d="M40 53C65 43 78 52 101 49M43 57Q59 51 99 52" stroke-width="1.1"/>
+        <path d="M44 53Q57 54 65 64Q49 64 44 53Z" fill="#ffe2a8"/>
+        <path d="m47 56 11 5m-8-29q4 6 1 12m8-12q5 7 2 12m7-9q5 6 2 10m7-6q4 4 2 7" stroke-width="1.7"/>
+        <circle cx="23" cy="45" r="5.8" fill="#fff1be"/>
+        <circle cx="22" cy="45" r="3.3" fill="#422e20"/>
+        <circle cx="21" cy="44" r="1.3" fill="white" stroke="none"/>
+        <path d="M40 66q10 3 16 1m11-2 8-4M30 33l-5 3" stroke-width=".85"/>
+      </g>
+    </symbol>
+    <g id="hydrilla-leaf" stroke="#35623f" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 0Q-3-9-19-12Q-10 0 0 0Z" fill="#a9ca78" stroke-width="1.15"/>
+      <path d="M0 0-13-9" fill="none" stroke-width=".8"/>
+    </g>
+    <g id="whorl">
+      <use href="#hydrilla-leaf"/>
+      <use href="#hydrilla-leaf" transform="scale(-1 1)"/>
+      <use href="#hydrilla-leaf" transform="rotate(31) scale(.8)"/>
+      <use href="#hydrilla-leaf" transform="scale(-1 1) rotate(31) scale(.8)"/>
+      <use href="#hydrilla-leaf" transform="rotate(-39) scale(.79)"/>
+      <use href="#hydrilla-leaf" transform="scale(-1 1) rotate(-39) scale(.79)"/>
+    </g>
+    <symbol id="plant" viewBox="0 0 134 100">
+      <ellipse cx="67" cy="50" rx="48" ry="43" fill="#ebf3dd"/>
+      <g fill="none" stroke="#35623f" stroke-linecap="round">
+        <path d="M66 85C68 61 47 46 55 16M66 85Q98 52 92 29M65 85Q38 72 29 48" stroke-width="2.45"/>
+        <path d="M66 85Q52 81 44 88M66 85Q59 90 61 97M66 85Q76 86 91 93M66 85Q78 96 81 95M66 85Q52 96 48 94M66 85Q81 80 90 86M66 85Q78 76 87 79" stroke-width="1.1"/>
+        <ellipse cx="42" cy="89" rx="5.6" ry="2.8" transform="rotate(-19 42 89)" fill="#b7995b"/>
+        <ellipse cx="91" cy="86" rx="5" ry="2.6" transform="rotate(18 91 86)" fill="#b7995b"/>
+      </g>
+      <use href="#whorl" transform="translate(55 18) rotate(9) scale(.78)"/>
+      <use href="#whorl" transform="translate(53 33) rotate(-4)"/>
+      <use href="#whorl" transform="translate(56 49) rotate(-13) scale(1.05)"/>
+      <use href="#whorl" transform="translate(62 65) rotate(-16) scale(.87)"/>
+      <use href="#whorl" transform="translate(93 29) rotate(-5) scale(.77)"/>
+      <use href="#whorl" transform="translate(92 45) rotate(7) scale(.96)"/>
+      <use href="#whorl" transform="translate(84 61) rotate(26) scale(.88)"/>
+      <use href="#whorl" transform="translate(76 74) rotate(37) scale(.67)"/>
+      <use href="#whorl" transform="translate(30 49) rotate(-25) scale(.79)"/>
+      <use href="#whorl" transform="translate(44 71) rotate(-37) scale(.82)"/>
+    </symbol>
+  </defs>
+</svg>

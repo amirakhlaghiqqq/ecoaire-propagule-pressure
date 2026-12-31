@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What counts as invasion success? | EcoAIRE</title>
+  <meta name="description" content="Compare how three freshwater studies tested the propagule pressure hypothesis and inspect their evidence.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <style>{{app.css}}
+{{story.css}}</style>
+</head>
+<body>
+  {{specimens.svg}}
+  <header class="site-header">
+    <div class="masthead">
+      <div class="identity">
+        <svg viewBox="0 0 42 32" width="38" height="29" aria-hidden="true">
+          <path d="M2 14q9-6 19 0t19 0M2 21q9-6 19 0t19 0M2 28q9-6 19 0t19 0" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linecap="round"/>
+          <path d="M14 9C19 1 27 0 32 2Q25 12 14 9Z" fill="currentColor"/>
+        </svg>
+        EcoAIRE
+        <span>Freshwater ecology</span>
+      </div>
+      <nav class="chapter-nav" aria-label="Chapters">
+        <a href="#hypothesis">Hypothesis</a>
+        <a href="#papers">Studies</a>
+        <a class="action action-primary" href="#compare">Compare studies</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    {{story.html}}
+    <section id="compare" tabindex="-1" aria-labelledby="question">
+      <div class="intro compare-intro">
+        <div>
+          <p class="shared-hypothesis">Shared hypothesis: <strong>greater propagule pressure is expected to favor invasion success.</strong></p>
+          <h2 id="question">What counts as invasion success?</h2>
+          <p>Three studies operationalize success as <strong>population persistence</strong>, <strong>species counts</strong> or <strong>tuber production</strong>.</p>
+        </div>
+        <a href="#hypothesis">Back to the story ↑</a>
+      </div>
+      <table id="comparison">
+        <caption class="sr-only">Study predictions, measurements, settings and evidence. Select a cell to inspect the original source.</caption>
+        <colgroup id="columns"></colgroup>
+        <thead><tr id="studies">
+          <th class="hint" scope="col">
+            <svg class="icon" aria-hidden="true"><use href="#book"/></svg>
+            <span>Click any cell to<br>verify its source</span>
+          </th>
+        </tr></thead>
+        <tbody id="findings"></tbody>
+      </table>
+      <div class="synthesis-cards" aria-label="Key contrasts across the three studies">
+        <article class="synth-card synth-measure">
+          <h3><svg aria-hidden="true" class="icon"><use href="#ruler"/></svg>Change in measurement</h3>
+          <div class="measure-shift" aria-label="Hydrilla pressure switch from field proxy to greenhouse dose">
+            <span class="shift-pill">Field biomass proxy (g m⁻²)</span>
+            <span class="shift-arrow" aria-hidden="true">→</span>
+            <span class="shift-pill">Greenhouse dose (0–10 fragments)</span>
+          </div>
+          <p>Strongest example: <strong>Hydrilla</strong> keeps the same species and outcome (<strong>dry tuber mass, g m⁻²</strong>) while changing how propagule pressure is measured between field and tank.</p>
+          <button class="source-action" data-source="chadwell:success" type="button">Check shared outcome · Methods, pp. 517–518</button>
+        </article>
+        <article class="synth-card synth-meaning">
+          <h3><svg aria-hidden="true" class="icon"><use href="#target"/></svg>Change in meaning</h3>
+          <ul class="meaning-list">
+            <li><strong>Water fleas:</strong> Did a population persist to day 41 during ongoing releases? <span>(yes/no)</span></li>
+            <li><strong>Aquarium fish:</strong> How many species per popularity bin reached each stage? <span>(6 bins)</span></li>
+            <li><strong>Hydrilla:</strong> How much dry tuber mass accumulated in a patch? <span>(g m⁻²)</span></li>
+          </ul>
+          <p>These outcomes answer <strong>different questions</strong> about invasion — they are not interchangeable measures of the same thing.</p>
+        </article>
+      </div>
+      <p class="control-strip">
+        <strong>Control gradient:</strong>
+        <span>Manipulated lab rates (Drake)</span>
+        <span aria-hidden="true">·</span>
+        <span>Field proxy + closed tank dose (Chadwell &amp; Engelhardt)</span>
+        <span aria-hidden="true">·</span>
+        <span>Regional retail proxy vs. continental records (Duggan)</span>
+      </p>
+    </section>
+  </main>
+  <dialog id="reader" aria-labelledby="reader-title">
+    <div class="reader-head">
+      <div id="reader-art" aria-hidden="true"></div>
+      <h2 id="reader-title"></h2>
+      <button type="button" class="close" id="close" autofocus>
+        Close <svg class="icon" aria-hidden="true"><use href="#cross"/></svg>
+      </button>
+    </div>
+    <div class="reader-content">
+      <section class="interpretation">
+        <h3 id="interpretation-heading">Summary</h3>
+        <p id="interpretation"></p>
+      </section>
+      <div id="sources"></div>
+    </div>
+  </dialog>
+  <script type="application/json" id="records">{{comparison.json}}</script>
+  <script>{{app.js}}
+{{story.js}}</script>
+</body>
+</html>
